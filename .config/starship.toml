@@ -5,17 +5,17 @@ format = "$hostname$directory$git_branch$golang$character"
 
 add_newline = true
 
-palette = "catppuccin"
+palette = "tokyonight_moon"
 
-# Matches the Ghostty "Catppuccin Mocha" theme
-[palettes.catppuccin]
-accent = "#b4befe"   # lavender
-subtle = "#f5c2e7"   # pink
-good   = "#a6e3a1"   # green
-bad    = "#eba0ac"   # maroon
-warn   = "#f9e2af"   # yellow
-info   = "#89dceb"   # sky
-pink   = "#f2cdcd"   # flamingo
+# Matches the Ghostty "Tokyo Night Moon" theme
+[palettes.tokyonight_moon]
+accent = "#82aaff"   # blue
+subtle = "#c099ff"   # purple
+good   = "#c3e88d"   # green
+bad    = "#ff757f"   # red
+warn   = "#ffc777"   # yellow
+info   = "#86e1fc"   # cyan
+pink   = "#fca7ea"   # magenta
 
 [character]
 format = "$symbol "

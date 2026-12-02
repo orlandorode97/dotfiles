@@ -1,9 +1,10 @@
-# ── Ghostty · minimal terminal · Oxocarbon ────────────────────
+# ── Ghostty · minimal terminal · Tokyo Night Moon ────────────────────
 # Reload: ⌘⇧,
 
 # ── Typography ───────────────────────────────────────────────
 # font-family = "Monaspace Neon"
 font-family = "BlexMono Nerd Font"
+# font-family = "IoskeleyMono Nerd Font Mono"
 font-size = 14
 font-thicken = true
 font-feature = +liga
@@ -11,12 +12,7 @@ font-feature = +calt
 adjust-cell-height = 8%
 
 # ── Colors ───────────────────────────────────────────────────
-# Oxocarbon · bg #161616 / fg #f2f4f8
-theme = "Catppuccin Mocha"
-selection-background = #393939
-selection-foreground = #f2f4f8
-cursor-color = #ffffff
-cursor-text = #161616
+theme = "TokyoNight Moon"
 cursor-style = bar
 cursor-style-blink = false
 
@@ -39,7 +35,6 @@ confirm-close-surface = false
 
 # ── Splits ───────────────────────────────────────────────────
 unfocused-split-opacity = 1
-split-divider-color = #d8c3a5
 
 # ── Behavior ─────────────────────────────────────────────────
 shell-integration = none

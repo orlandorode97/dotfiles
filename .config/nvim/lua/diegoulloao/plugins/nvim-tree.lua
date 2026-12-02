@@ -92,6 +92,11 @@ return {
       },
     })
 
-
+    -- nvim-tree hardcodes the folder icon color; follow the theme's Directory instead
+    local function link_folder()
+      vim.api.nvim_set_hl(0, "NvimTreeFolderIcon", { link = "Directory" })
+    end
+    link_folder()
+    vim.api.nvim_create_autocmd("ColorScheme", { callback = link_folder })
   end,
 }

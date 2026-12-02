@@ -23,7 +23,7 @@ config.window_padding = {
 }
 
 config.window_decorations = "RESIZE"
-config.font = wezterm.font("Monaspace Neon", { weight = "Bold" })
+config.font = wezterm.font("BlexMono Nerd Font")
 config.harfbuzz_features = { "catl=1", "clig=1", "liga=1" }
 config.font_size = 14
 config.use_fancy_tab_bar = false

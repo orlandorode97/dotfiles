@@ -6,5 +6,5 @@ require("diegoulloao.core.keymaps.main")
 
 -- load plugins
 require("diegoulloao.plugins-setup")
-vim.cmd([[ colorscheme nordfox]])
+vim.cmd([[ colorscheme tokyonight-moon]])
 vim.cmd([[highlight GitSignsCurrentLineBlame guifg=Yellow]])

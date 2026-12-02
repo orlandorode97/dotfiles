@@ -98,6 +98,9 @@ return {
         live_grep = {
           previewer = true,
         },
+        colorscheme = {
+          enable_preview = true, -- apply each theme while moving through the list
+        },
       },
 
       extensions = {
